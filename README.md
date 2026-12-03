@@ -4,9 +4,12 @@
 > repository. The live site is at [smarttools-nav.vercel.app](https://smarttools-nav.vercel.app).
 
 > [!IMPORTANT]
-> ## This repository is the website only
-> What is published here is the **SmartTools website**: the landing page, the simulated HUD demo, the printable
-> markers and the first dock design.
+> ## This repository is an earlier version of the website
+> What is published here is the source of the **SmartTools website as of version 0.0.17**: the landing page, the
+> simulated HUD demo, the printable markers and the first dock design.
+>
+> **The live site is no longer built from this repository.** It is deployed from the private repository, so its
+> pages and behaviour are newer than this source, and the page descriptions below describe version 0.0.17.
 >
 > **The real SmartTools application is not in this repository yet.** I will publish it over the coming weeks, within
 > the next month.
