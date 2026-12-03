@@ -1,5 +1,8 @@
 # SmartTools
 
+> ⚡ Active development (real-hardware work, motion compensation, the portrait phone cradle) continues in a private
+> repository. The live site is at [smarttools-nav.vercel.app](https://smarttools-nav.vercel.app).
+
 > [!IMPORTANT]
 > ## This repository is the website only
 > What is published here is the **SmartTools website**: the landing page, the simulated HUD demo, the printable
